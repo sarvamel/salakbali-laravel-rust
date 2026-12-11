@@ -9,3 +9,4 @@ All notable changes to this project are documented here. The format follows
 ### Added
 
 - Initial package scaffold from the `everything-laravel-rust` template.
+- `Contact`, `ContactKind`, `NewContact`, `UpdateContact`, `ContactQuery`, and the `Contacts` service with per-kind unique email, deactivation, and ordered listing.

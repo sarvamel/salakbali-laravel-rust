@@ -1,7 +1,8 @@
-//! Contacts and contact kinds for [Laravel for Rust](https://crates.io/crates/laravel-rust).
+//! Contacts for [Laravel for Rust](https://crates.io/crates/laravel-rust).
 //!
-//! [`SalakBaliServiceProvider`] registers the package's migrations. Register it in
-//! your application:
+//! The package stores customers, suppliers, and staff as rows in
+//! `salak_contacts`. It keeps a Laravel for Rust [`SalakBaliServiceProvider`]
+//! and a [`Contacts`] service; it does not know about users, roles, or HTTP.
 //!
 //! ```no_run
 //! use laravel::Application;
@@ -13,7 +14,28 @@
 //!     })
 //!     .create();
 //! ```
+//!
+//! ```no_run
+//! use salakbali_laravel::{ContactKind, Contacts, NewContact};
+//!
+//! async fn add_customer(contacts: Contacts) -> Result<(), salakbali_laravel::SalakError> {
+//!     let contact = contacts
+//!         .create(NewContact::new(ContactKind::Customer, "Ayu").email("ayu@example.com"))
+//!         .await?;
+//!
+//!     assert_eq!(contact.display_name, "Ayu");
+//!     Ok(())
+//! }
+//! ```
 
+mod error;
+mod models;
 mod provider;
+mod services;
+mod support;
 
+pub use error::{SalakError, SalakResult};
+pub use models::{Contact, ContactKind};
 pub use provider::SalakBaliServiceProvider;
+pub use services::contacts::Contacts;
+pub use support::{ContactQuery, NewContact, UpdateContact};

@@ -1,29 +1,8 @@
 #![allow(dead_code, missing_docs)]
 
-use laravel::auth::{Authenticatable, RememberToken};
 use laravel::foundation::{Application, ApplicationBuilder};
-use laravel::hash::PasswordHash;
-use laravel::model;
-
-laravel::db::migrations!(fn test_migrations = "tests/database/migrations");
-use laravel::time::Timestamp;
 
 use salakbali_laravel::SalakBaliServiceProvider;
-
-/// A minimal authenticated subject for package tests.
-#[laravel::model::model]
-#[derive(Authenticatable)]
-pub struct User {
-    pub id: i64,
-    pub name: String,
-    pub email: String,
-    #[serde(skip)]
-    pub password: PasswordHash,
-    #[serde(skip)]
-    pub remember_token: Option<RememberToken>,
-    pub created_at: Timestamp,
-    pub updated_at: Timestamp,
-}
 
 /// Build the test application shared by the package's integration tests.
 pub fn configure() -> ApplicationBuilder {
@@ -31,10 +10,6 @@ pub fn configure() -> ApplicationBuilder {
         .for_testing(env!("CARGO_MANIFEST_DIR"))
         .with_providers(|providers| {
             providers.add(SalakBaliServiceProvider);
-        })
-        .with_migrations(test_migrations())
-        .with_auth(|auth, _| {
-            auth.session::<model::Users<User>>();
         })
         .refresh_database();
 
