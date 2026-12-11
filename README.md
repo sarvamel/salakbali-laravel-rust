@@ -1,13 +1,11 @@
 # salakbali-laravel-rust
 
-Package Laravel for Rust untuk kontak pada backend kafe `kedondongmasam`. Satu tabel
+Package Laravel for Rust untuk kontak. Satu tabel
 `salak_contacts` menyimpan customer, supplier, dan staf.
 
 - Crate: `salakbali-laravel`
 - Provider: `SalakBaliServiceProvider`
 - Target: Rust 1.99, edition 2024, `laravel-rust` 0.3.0
-- Desain sistem dan DAG: `../kedondongmasam-laravel-rust/PLAN.md`
-- Aturan wajib: `../kedondongmasam-laravel-rust/AGENTS.md`
 
 ## Tipe
 

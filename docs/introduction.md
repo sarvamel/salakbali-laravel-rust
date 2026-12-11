@@ -1,7 +1,7 @@
 # salakbali-laravel
 
 `salakbali-laravel` menyimpan customer, supplier, dan staf sebagai kontak untuk
-package Laravel for Rust di backend kafe `kedondongmasam`.
+package Laravel for Rust.
 
 Provider `SalakBaliServiceProvider` mendaftarkan tabel `salak_contacts`:
 
