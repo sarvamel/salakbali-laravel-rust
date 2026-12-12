@@ -4,6 +4,7 @@ mod by_kind;
 mod create;
 mod deactivate;
 mod find;
+mod integration;
 mod update;
 
 /// Creates, reads, updates, and deactivates contacts.

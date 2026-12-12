@@ -29,12 +29,16 @@
 //! ```
 
 mod error;
+mod events;
+mod integration;
 mod models;
 mod provider;
 mod services;
 mod support;
 
 pub use error::{SalakError, SalakResult};
+pub use events::{ContactArchived, ContactCreated};
+pub use integration::{CONTACT_COLUMN, CONTACT_TABLE, ContactId, HasContact, contact_column};
 pub use models::{Contact, ContactKind};
 pub use provider::SalakBaliServiceProvider;
 pub use services::contacts::Contacts;

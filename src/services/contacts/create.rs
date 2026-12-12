@@ -1,6 +1,7 @@
 use laravel::model::create;
 
 use crate::error::{SalakError, SalakResult};
+use crate::events::ContactCreated;
 use crate::models::Contact;
 use crate::support::{NewContact, normalize_email, normalize_name, normalize_text};
 
@@ -33,7 +34,7 @@ impl Contacts {
             }
         }
 
-        Ok(create!(Contact {
+        let contact = create!(Contact {
             kind: input.kind,
             display_name,
             email,
@@ -44,6 +45,10 @@ impl Contacts {
             active: input.active,
             ..
         })
-        .await?)
+        .await?;
+
+        ContactCreated { contact_id: contact.id }.dispatch().await?;
+
+        Ok(contact)
     }
 }

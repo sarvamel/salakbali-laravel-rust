@@ -1,4 +1,5 @@
 use crate::error::{SalakError, SalakResult};
+use crate::events::ContactArchived;
 use crate::models::Contact;
 
 use super::Contacts;
@@ -17,6 +18,8 @@ impl Contacts {
             .update()
             .active(false)
             .await?;
+
+        ContactArchived { contact_id: id }.dispatch().await?;
 
         Ok(())
     }
