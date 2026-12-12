@@ -3,7 +3,7 @@
 `salakbali-laravel` menyimpan customer, supplier, dan staf sebagai kontak untuk
 package Laravel for Rust.
 
-Provider `SalakBaliServiceProvider` mendaftarkan tabel `salak_contacts`:
+Provider `SalakBaliServiceProvider` mendaftarkan tabel `salakbali_contacts`:
 
 ```rust
 use laravel::Application;

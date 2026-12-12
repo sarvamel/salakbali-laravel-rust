@@ -1,7 +1,7 @@
 //! Contacts for [Laravel for Rust](https://crates.io/crates/laravel-rust).
 //!
 //! The package stores customers, suppliers, and staff as rows in
-//! `salak_contacts`. It keeps a Laravel for Rust [`SalakBaliServiceProvider`]
+//! `salakbali_contacts`. It keeps a Laravel for Rust [`SalakBaliServiceProvider`]
 //! and a [`Contacts`] service; it does not know about users, roles, or HTTP.
 //!
 //! ```no_run

@@ -27,7 +27,7 @@ impl ContactKind {
 }
 
 /// A customer, supplier, or staff member.
-#[model(table = "salak_contacts")]
+#[model(table = "salakbali_contacts")]
 pub struct Contact {
     /// The primary key.
     pub id: i64,

@@ -1,7 +1,7 @@
 # salakbali-laravel-rust
 
 Package Laravel for Rust untuk kontak. Satu tabel
-`salak_contacts` menyimpan customer, supplier, dan staf.
+`salakbali_contacts` menyimpan customer, supplier, dan staf.
 
 - Crate: `salakbali-laravel`
 - Provider: `SalakBaliServiceProvider`

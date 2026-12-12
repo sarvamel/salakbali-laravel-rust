@@ -3,7 +3,7 @@ use laravel::db::Transaction;
 /// Create the contact table.
 pub async fn migrate(tx: &mut Transaction<'_>) -> laravel::Result<()> {
     tx.schema()
-        .create("salak_contacts", |table| {
+        .create("salakbali_contacts", |table| {
             table.id();
             table.string("kind");
             table.string("display_name");
