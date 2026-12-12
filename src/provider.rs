@@ -4,9 +4,9 @@ use laravel::foundation::ServiceProvider;
 laravel::db::migrations!(fn package_migrations = "database/migrations");
 
 /// Registers the package's migrations.
-pub struct SalakBaliServiceProvider;
+pub struct SalakbaliServiceProvider;
 
-impl ServiceProvider for SalakBaliServiceProvider {
+impl ServiceProvider for SalakbaliServiceProvider {
     fn register(&self, app: &mut Registrar) {
         app.migrations().add(package_migrations());
 

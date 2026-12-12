@@ -2,14 +2,14 @@
 
 use laravel::foundation::{Application, ApplicationBuilder};
 
-use salakbali_laravel::SalakBaliServiceProvider;
+use salakbali_laravel::SalakbaliServiceProvider;
 
 /// Build the test application shared by the package's integration tests.
 pub fn configure() -> ApplicationBuilder {
     let builder = Application::configure()
         .for_testing(env!("CARGO_MANIFEST_DIR"))
         .with_providers(|providers| {
-            providers.add(SalakBaliServiceProvider);
+            providers.add(SalakbaliServiceProvider);
         })
         .refresh_database();
 

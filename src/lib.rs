@@ -1,16 +1,16 @@
 //! Contacts for [Laravel for Rust](https://crates.io/crates/laravel-rust).
 //!
 //! The package stores customers, suppliers, and staff as rows in
-//! `salakbali_contacts`. It keeps a Laravel for Rust [`SalakBaliServiceProvider`]
+//! `salakbali_contacts`. It keeps a Laravel for Rust [`SalakbaliServiceProvider`]
 //! and a [`Contacts`] service; it does not know about users, roles, or HTTP.
 //!
 //! ```no_run
 //! use laravel::Application;
-//! use salakbali_laravel::SalakBaliServiceProvider;
+//! use salakbali_laravel::SalakbaliServiceProvider;
 //!
 //! let _app = Application::configure()
 //!     .with_providers(|providers| {
-//!         providers.add(SalakBaliServiceProvider);
+//!         providers.add(SalakbaliServiceProvider);
 //!     })
 //!     .create();
 //! ```
@@ -40,6 +40,6 @@ pub use error::{SalakError, SalakResult};
 pub use events::{ContactArchived, ContactCreated};
 pub use integration::{CONTACT_COLUMN, CONTACT_TABLE, ContactId, HasContact, contact_column};
 pub use models::{Contact, ContactKind};
-pub use provider::SalakBaliServiceProvider;
+pub use provider::SalakbaliServiceProvider;
 pub use services::contacts::Contacts;
 pub use support::{ContactQuery, NewContact, UpdateContact};

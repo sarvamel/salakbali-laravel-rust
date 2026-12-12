@@ -1,12 +1,12 @@
 use laravel::Application;
 use laravel::foundation::ApplicationBuilder;
 
-use salakbali_laravel::SalakBaliServiceProvider;
+use salakbali_laravel::SalakbaliServiceProvider;
 
 pub(crate) fn configure() -> ApplicationBuilder {
     Application::configure()
         .with_providers(|providers| {
-            providers.add(SalakBaliServiceProvider);
+            providers.add(SalakbaliServiceProvider);
         })
         .with_routing(|routing, _| {
             routing.web(|route| {
