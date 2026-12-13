@@ -1,8 +1,31 @@
 # Instalasi
 
-Selama package belum dipublikasikan, gunakan path dependency ke direktori sibling:
+Crate tersedia di crates.io:
 
 ```toml
 [dependencies]
-salakbali-laravel = { path = "../salakbali-laravel-rust" }
+salakbali-laravel = "0.1"
 ```
+
+Daftarkan provider di aplikasi:
+
+```rust
+use laravel::Application;
+use salakbali_laravel::SalakbaliServiceProvider;
+
+Application::configure()
+    .with_providers(|providers| {
+        providers.add(SalakbaliServiceProvider);
+    })
+    .create();
+```
+
+Jalankan migrasi aplikasi:
+
+```sh
+laravel migrate
+```
+
+Provider mendaftarkan direktori migrasi package. Package tidak memilih driver database;
+aplikasi mengaktifkan driver pada dependency `laravel-rust` miliknya, misalnya
+`database-postgres` atau `database-sqlite`.
