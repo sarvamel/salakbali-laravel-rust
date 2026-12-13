@@ -53,9 +53,11 @@ let active = contacts
 
 ## Instalasi
 
-Selama package belum dipublikasikan, gunakan path dependency ke direktori sibling:
+Crate tersedia di crates.io:
 
 ```toml
 [dependencies]
-salakbali-laravel = { path = "../salakbali-laravel-rust" }
+salakbali-laravel = "0.1"
 ```
+
+Daftarkan `SalakbaliServiceProvider` seperti di `docs/installation.md`.
