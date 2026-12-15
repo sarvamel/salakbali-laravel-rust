@@ -1,6 +1,6 @@
 # Usage
 
-Each section solves one task. The examples use `salakbali-laravel` `0.1.1` and assume a booted
+Each section solves one task. The examples use `salakbali-laravel` `0.1.8` and assume a booted
 application with the package migration applied.
 
 ## Create a contact

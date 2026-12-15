@@ -3,7 +3,7 @@
 This page adds `salakbali-laravel` to a Laravel for Rust application, runs its migration, and
 proves the package boots.
 
-Package `salakbali-laravel` `0.1.1`, commit `8f11d8c`, Rust `1.99`.
+Package `salakbali-laravel` `0.1.8`, commit `8f11d8c`, Rust `1.99`.
 
 ## Before you start
 
@@ -74,7 +74,7 @@ cargo test -p salakbali-laravel --all-targets --features sqlite
 cargo test -p salakbali-laravel --doc --features sqlite
 ```
 
-Expected: 6 contact tests, 2 integration tests, and 2 doctests pass. On `0.1.1` at commit
+Expected: 6 contact tests, 2 integration tests, and 2 doctests pass. On `0.1.8` at commit
 `8f11d8c` the first command reports exactly those counts and the second compiles the two
 `no_run` examples in the crate doc.
 

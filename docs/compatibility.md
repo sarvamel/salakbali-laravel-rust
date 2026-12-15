@@ -1,6 +1,6 @@
 # Compatibility
 
-Package `salakbali-laravel` `0.1.1`, commit `8f11d8c`, analyzed `2026-12-14`.
+Package `salakbali-laravel` `0.1.8`, commit `8f11d8c`, analyzed `2026-12-14`.
 
 ## Supported versions
 

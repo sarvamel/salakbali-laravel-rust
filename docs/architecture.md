@@ -3,7 +3,7 @@
 The package is a table plus a stateless service inside a Laravel for Rust package shell. The
 only framework-facing files are the provider, the model, the events, and the error bridge.
 
-Package `salakbali-laravel` `0.1.1`, commit `8f11d8c`.
+Package `salakbali-laravel` `0.1.8`, commit `8f11d8c`.
 
 ## Module layout
 

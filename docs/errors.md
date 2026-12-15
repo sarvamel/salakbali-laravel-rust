@@ -4,7 +4,7 @@ Every fallible operation returns `Result<T, SalakError>`. `SalakError` implement
 `std::error::Error` through `thiserror`, derives `Clone` and `Debug`, and does not implement
 `PartialEq`; compare variants with `matches!` (`src/error.rs:6-7`).
 
-Package `salakbali-laravel` `0.1.1`, commit `8f11d8c`.
+Package `salakbali-laravel` `0.1.8`, commit `8f11d8c`.
 
 ## Error shape
 
