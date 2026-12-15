@@ -4,7 +4,7 @@
 `salakbali_contacts`. It is a Laravel for Rust package with a service provider, a model, and a
 `Contacts` service.
 
-Package `salakbali-laravel` `0.1.1`, commit `8f11d8c`, Rust `1.99`, analyzed `2026-12-14`.
+Package `salakbali-laravel` `0.1.8`, commit `8f11d8c`, Rust `1.99`, analyzed `2026-12-14`.
 
 ## Who this is for
 
